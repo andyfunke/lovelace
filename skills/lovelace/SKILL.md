@@ -15,6 +15,8 @@ Three primitives govern every decision. Keep them distinct:
 
 A new version changes the value at a location. An advance consumes a distinct occurrence. Never confuse the two.
 
+If you are a small model, or want numbered steps to follow, use [STEPS.md](STEPS.md). It walks through this same procedure with a card to fill in, yes or no gates, a worked example and practice cases.
+
 ## When to listen
 
 At commission admission, bind both predictions and the next safe checkpoint. Thereafter observe only after a settled attempt, a handoff, a comparison failure, a proposed stop, a resumption, a changed premise, a lost worker, or a missed declared heartbeat. Re-evaluate before any proposed retry. Coalesce duplicates by occurrence and evidence revision. Prefer cheap deterministic checks. Never poll. If the host supplies no native observer, the acting agent itself must perform this review at each boundary and persist the disposition.
