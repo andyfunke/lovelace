@@ -14,7 +14,7 @@ RHA distributes the work of an experienced human operator across five Patron Sai
 
 | Patron | Finding | What Lovelace does with it |
 | --- | --- | --- |
-| [Hecate](https://github.com/andyfunke/triple-hecate) | A requirement was implicit, or a plausible cause remains unexplored. | Finds which work depends on it and where the new investigation belongs. |
+| [Hecate](https://github.com/andyfunke/triple-hecate) | A feature is about to have its tests written. | Lists, once, the cases those tests must cover. |
 | [Jacquard](https://github.com/andyfunke/Jacquard) | The user needs a particular effect at a particular recipient. | Works backward from that observation to the next operation the agent can perform. |
 | [Janus](https://github.com/andyfunke/janus) | Two explanations imply different repairs but agree on the next useful check. | Schedules the shared check and preserves a distinct continuation for each possible answer. |
 | [Trismegistus](https://github.com/andyfunke/trismegistus) | Every component passed, yet their combination lost a required effect. | Returns work to the first disputed handoff and keeps track of which dependents need another examination. |
@@ -96,9 +96,9 @@ A recovery counts when fresh evidence shows that the previously blocked horizon 
 
 ## Where the two rails meet
 
-On the **delivery rail**, Lovelace has a specific place in specification drafting. Hecate expands the obligations. Jacquard defines how the recipient will recognize satisfaction. Lovelace composes the work. Trismegistus challenges the composition. If refinement reveals a new authorized distinction, it returns to Jacquard and the affected work is composed again.
+On the **delivery rail**, Lovelace has a specific place in specification drafting. Jacquard defines how the recipient will recognize satisfaction. Lovelace composes the work. Trismegistus challenges the composition. If refinement reveals a new authorized distinction, it returns to Jacquard and the affected work is composed again.
 
-On the **self-healing rail**, the Inquisitor uses Reaper to survey the affected run, including successes that contradict a proposed diagnosis. Hecate expands and reduces the possible causes. Jacquard recovers the broken promise. Where rival explanations would change the work, Janus identifies what could separate them. Lovelace schedules the check and preserves its returns. Trismegistus challenges the correction and its consequences for the whole.
+On the **self-healing rail**, the Inquisitor uses Reaper to survey the affected run, including successes that contradict a proposed diagnosis. Jacquard recovers the broken promise. Where rival explanations would change the work, Janus identifies what could separate them. Lovelace schedules the check and preserves its returns. Trismegistus challenges the correction and its consequences for the whole.
 
 Lovelace coaches across both rails. The host retains authority over execution. Nexus grants work, Superrunner dispatches it, and the spool preserves the caller’s place. A repair can open another investigation with its own return point. Each result must get back to the particular operation that needed it.
 
