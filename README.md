@@ -113,3 +113,5 @@ To test the coach, run [the missing-bird rehearsal](REHEARSAL.md) one observatio
 ## Parallax
 
 [Ada’s reinforcement check](skills/lovelace/PARALLAX.md) separates progress from credit for a method.
+
+Ada owns decision receipts. Her [Parallax contract register](https://github.com/andyfunke/parallax/blob/bb21150b66adde9da99857d5bbfa6dabb76c70ed/CONTRACTS.md) binds the spell to the runner.

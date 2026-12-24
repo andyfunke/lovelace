@@ -39,3 +39,7 @@ The reference accepts normalized, independently authenticated records. Revision 
 Run `python -m unittest discover -s tests -v` in this directory with Python 3.10+. The initial nine tests include 243 evidence combinations. The checkpoint test covers stale and malformed input.
 
 The trusted host calls `checkpoint(ticket, revision, evidence)`. Add the current ticket to [the example](replay.json), omit its expected result and trajectory, and supply optional history triples (local advance, external advance, prior gain consumed) and an alternative flag. Bind the plan before execution and read receipts independently. A missing reader yields HOLD. A PASS is advisory. The caller owns freshness, authentication, invalidation and exactly-once credit.
+
+## Runner and decision receipts
+
+Use runner_review for a settled execution. Bind operator in addition to ticket and revision. Supply the independently frozen execution plan and causal events, including the seal, through the host. Match each receipt locator to the actual finish evidence. Missing acknowledgment or a stale journal withholds credit. A standalone checkpoint is advisory. Ada issues decision_receipt after choosing a continuation. Its disposition records a choice and its effect field records the preceding execution. Append subsequent recipient evidence separately.
