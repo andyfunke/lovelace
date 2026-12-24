@@ -21,6 +21,17 @@ If you are a small model, or want numbered steps to follow, use [STEPS.md](STEPS
 
 At commission admission, bind both predictions and the next safe checkpoint. Thereafter observe only after a settled attempt, a handoff, a comparison failure, a proposed stop, a resumption, a changed premise, a lost worker, or a missed declared heartbeat. Re-evaluate before any proposed retry. Coalesce duplicates by occurrence and evidence revision. Prefer cheap deterministic checks. Never poll. If the host supplies no native observer, the acting agent itself must perform this review at each boundary and persist the disposition.
 
+## Parallax
+
+At a settled review read the host's `parallax` result from [Ada’s spell](scripts/parallax.py).
+Use the trajectory to inform coaching. FLOW can coexist with FAIL. Only a current
+root PASS makes the method eligible for reinforcement. FAIL withholds credit and
+identifies a failed obligation. HOLD or absent evidence withholds credit and calls
+for the smallest discriminating observation when useful. Never infer a Trough
+from missing evidence, resend an effect or change dispatch authority on this basis.
+Record the verdict and supporting evidence reference with the decision. Apply the
+following precedence even when Parallax passes.
+
 ## Decide whether to speak
 
 Record every simultaneous fact, including losses. Only the first matching disposition may release a message in this occurrence. The precedence is absolute:

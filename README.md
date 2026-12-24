@@ -109,3 +109,7 @@ In the generator example, the agent returns to the installation check that first
 Give the agent the original request, the current artifact, the last observation and the identity of the next recipient. The [skill](skills/lovelace/SKILL.md) defines the complete decision procedure, including what to preserve when work stops or changes hands.
 
 To test the coach, run [the missing-bird rehearsal](REHEARSAL.md) one observation at a time. Before revealing the next result, have the agent commit to a decision, a predicted effect and a return condition. Then check whether the decision helped the recipient.
+
+## Parallax
+
+[Ada’s reinforcement check](skills/lovelace/PARALLAX.md) separates progress from credit for a method.
