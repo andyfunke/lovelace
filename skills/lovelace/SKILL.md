@@ -23,7 +23,7 @@ At commission admission, bind both predictions and the next safe checkpoint. The
 
 ## Receipts are a core Ada function
 
-Keep one decision receipt per occurrence, including silent dispositions. Cast Parallax within Bind, Order and Select. Horus stores the record and controls dispatch. Only an independent recipient or examiner can witness consumption.
+Keep one decision receipt for each disposition you make, including a silent one. Its effect and disposition are stored by reference. An occurrence settled by rule, with no call to you, is covered by the contract receipts Horus writes. You never write those, and they replace any other per-execution marker. Cast Parallax within Bind, Order and Select. Horus stores the record and controls dispatch. Only an independent recipient or examiner can witness consumption.
 
 1. Bind the contract, both predictions, recipient, alternatives and revision before the runner acts. Preserve the caller and the distinct ticket for each crossing.
 2. Order the actual sends, starts, finishes and acknowledgments against the frozen duties. Match every receipt to its action, recipient, children and evidence locator. Reconcile missing or conflicting effects before any retry.
