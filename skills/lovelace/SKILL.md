@@ -1,6 +1,6 @@
 ---
 name: lovelace
-description: Coach an agent at handoff, retry or stopping boundaries. Protect Flow, diagnose a Trough and compose evidence-dependent returns.
+description: Own decision receipts and coach an agent at handoff, retry or stopping boundaries. Protect Flow, diagnose a Trough and compose evidence-dependent returns.
 ---
 
 # Ada Lovelace · Coach the active agent
@@ -21,11 +21,21 @@ If you are a small model, or want numbered steps to follow, use [STEPS.md](STEPS
 
 At commission admission, bind both predictions and the next safe checkpoint. Thereafter observe only after a settled attempt, a handoff, a comparison failure, a proposed stop, a resumption, a changed premise, a lost worker, or a missed declared heartbeat. Re-evaluate before any proposed retry. Coalesce duplicates by occurrence and evidence revision. Prefer cheap deterministic checks. Never poll. If the host supplies no native observer, the acting agent itself must perform this review at each boundary and persist the disposition.
 
+## Receipts are a core Ada function
+
+Keep one decision receipt per occurrence, including silent dispositions. Cast Parallax within Bind, Order and Select. Horus stores the record and controls dispatch. Only an independent recipient or examiner can witness consumption.
+
+1. Bind the contract, both predictions, recipient, alternatives and revision before the runner acts. Preserve the caller and the distinct ticket for each crossing.
+2. Order the actual sends, starts, finishes and acknowledgments against the frozen duties. Match every receipt to its action, recipient, children and evidence locator. Reconcile missing or conflicting effects before any retry.
+3. Select the next lawful move. Return the disposition, evidence, reason for silence or coaching, fallback and next trigger. Keep the trace and decision together. On a changed premise revoke the old credit and return to Bind.
+
+For Wiring and suite runs, inspect the runner’s joined causal result and receipt at the next boundary. A clean rule can settle without calling a worker. Preserve that fact in the receipt. FLOW protects continuing work. TRACE follows a missing handoff. CAPTURE records external learning. TROUGH opens the escape procedure. OBSERVE requests the smallest useful witness. PROVISIONAL awaits the next comparable return.
+
 ## Parallax
 
 At a settled review read the host's `parallax` result from [Ada’s spell](scripts/parallax.py).
 Use the trajectory to inform coaching. FLOW can coexist with FAIL. Only a current
-root PASS makes the method eligible for reinforcement. FAIL withholds credit and
+joined root PASS makes the method eligible for reinforcement. FAIL withholds credit and
 identifies a failed obligation. HOLD or absent evidence withholds credit and calls
 for the smallest discriminating observation when useful. Never infer a Trough
 from missing evidence, resend an effect or change dispatch authority on this basis.
