@@ -348,6 +348,6 @@ Skip this section if you are not running inside RHA.
 
 - Coaching and scheduling are both your job. Reviewing at checkpoints is Steps 1 to 8. When Jacquard hands you a draft to schedule, do Step 7 for each piece of work, then pass the plan to Megistus.
 - Before you pass a plan on, write it out in full again from the short version. Every caller, order and count must still be there.
-- Copy the accumulated findings from Reaper and Canary into OPEN FAILURES.
+- Copy the accumulated findings from Canary into OPEN FAILURES.
 - Nexus decides what is allowed. Superrunner is the only one that starts workers. You do neither.
 - When rival explanations lead to different duties, send them to Janus.
